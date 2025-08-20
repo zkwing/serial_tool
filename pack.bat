@@ -40,7 +40,7 @@ if errorlevel 1 (
     exit /b 1
 )
 
-nuitka --standalone --mingw64 --onefile --enable-plugin=tk-inter  --show-progress --disable-console --output-dir="%OUTPUT_DIR%"  --file-version="%VERSION%" --product-version="%PRODUCTION%" --file-description="log_search_tool" log_search.py
+nuitka --standalone --mingw64 --onefile --enable-plugin=tk-inter  --show-progress --disable-console --output-dir="%OUTPUT_DIR%"  --file-version="%VERSION%" --product-version="%PRODUCTION%" --file-description="serial_tool" serial_tool.py
 
 pause
 :: 打包完成后打印信息
